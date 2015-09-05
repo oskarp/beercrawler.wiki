@@ -1,7 +1,6 @@
 The configuration file is found in /src/main/resources. This file has the following properties.
 
-**beercrawler.bolaget.api.url** 
-
+#beercrawler.bolaget.api.url
 This is the url to the XML representation of Systembolagets API.
 Default is http://www.systembolaget.se/api/assortment/products/xml
 

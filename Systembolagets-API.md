@@ -1,7 +1,7 @@
 ## Artikel
 Response on an article may look as follows
 
-```   
+```XML   
     <artikel>
 		<nr>8962603</nr>
 		<Artikelid>1000158</Artikelid>

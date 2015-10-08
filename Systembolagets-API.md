@@ -1,7 +1,7 @@
 ## Artikel
 Response on an article may look as follows
 
-<artikel>
+`    <artikel>
 		<nr>8962603</nr>
 		<Artikelid>1000158</Artikelid>
 		<Varnummer>89626</Varnummer>
@@ -25,4 +25,4 @@ Response on an article may look as follows
 		<Sortiment>BS</Sortiment>
 		<Ekologisk>0</Ekologisk>
 		<Koscher>0</Koscher>
-	</artikel>
+    </artikel>`
